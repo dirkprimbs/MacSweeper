@@ -14,7 +14,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/MacSweeper.git"
+    "url": "https://github.com/dirkprimbs/MacSweeper.git"
   },
   "devDependencies": {
     "electron": "^28.0.0",
