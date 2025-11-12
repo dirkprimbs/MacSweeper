@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacSweeper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="root">
+        <div class="game-container">
+            <div class="header">
+                <button id="close-btn" class="close-button" title="Close">×</button>
+                <h1>MacSweeper</h1>
+            </div>
+            <div class="controls">
+                <div class="difficulty-selector">
+                    <button class="difficulty-btn" data-difficulty="easy">Easy</button>
+                    <button class="difficulty-btn active" data-difficulty="intermediate">Intermediate</button>
+                    <button class="difficulty-btn" data-difficulty="expert">Expert</button>
+                </div>
+                <div class="game-stats">
+                    <div class="stat">
+                        <span class="stat-label">Mines:</span>
+                        <span id="mine-count" class="stat-value">40</span>
+                    </div>
+                    <button id="reset-btn" class="reset-button">😊</button>
+                    <div class="stat">
+                        <span class="stat-label">Time:</span>
+                        <span id="timer" class="stat-value">0</span>
+                    </div>
+                </div>
+            </div>
+            <div id="board-container" class="board-container"></div>
+            <div id="game-message" class="game-message"></div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
+
